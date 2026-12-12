@@ -1,10 +1,4 @@
 #clang -O2 -ffreestanding -nostdlib -fno-builtin --target=x86_64-windows-msvc -fuse-ld=lld-link -Wl,-entry:efi_main -Wl,-subsystem:efi_application -I./sys/posix-uefi/uefi -o BootX64.efi  Bootx64.c ./sys/posix-uefi/uefi/*.c 
-#
- # KgoldOSv2.0 - Build v1.2.5 (https://github.com/DinoNuggetz1/KgoldOSv2.0)
- # Copyright (C) 2026 (DinoNuggetz1)@github.com
- # Free software under GNU GPL v3 or later, with ABSOLUTELY NO WARRANTY.
- # Section 7 terms: Preserve this attribution; mark modified versions with a date and Original File Version.
- #
 #Build
 if [ "$1" = "-wEnable" ]; then
     echo -e "\033[35m"
